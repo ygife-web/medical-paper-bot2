@@ -1,17 +1,5 @@
 {
   "reported_pmids": {
-    "42270151": {
-      "title": "National patterns and variation in regional anesthesia use for shoulder, hip, knee, and ankle arthroplasty: a National Inpatient Sample analysis.",
-      "reported_at": "2026-06-16T16:11:38.815522"
-    },
-    "42269556": {
-      "title": "Effects of deep parasternal intercostal plane block on opioid consumption and pain after cardiac surgery: a meta-analysis of randomized controlled trials with meta-regression and trial sequential analysis.",
-      "reported_at": "2026-06-16T16:11:38.815522"
-    },
-    "42268736": {
-      "title": "Large-Scale Evaluation of Five Large Language Models in Anesthesia Decision-Making for Hip Fracture Surgery.",
-      "reported_at": "2026-06-16T16:11:38.815522"
-    },
     "42270529": {
       "title": "Perioperative discontinuation of SGLT2-inhibitors and cardiac complications after noncardiac surgery: secondary analysis of two prospective observational cohort studies.",
       "reported_at": "2026-06-17T12:57:54.079790"
@@ -2179,6 +2167,14 @@
     "43166840": {
       "title": "Long-term Outcomes of Aneurysm Sac Enlargement ≥10 mm After Endovascular Aneurysm Repair and the Role of Open Conversion.",
       "reported_at": "2026-12-13T09:19:46.082393"
+    },
+    "43172474": {
+      "title": "Fully Robotic Closed-Chest Mitral Valve Repair and Concomitant Coronary Artery Bypass Grafting.",
+      "reported_at": "2026-12-14T09:44:16.676568"
+    },
+    "43159651": {
+      "title": "Coronary-Artery Bypass Grafting.",
+      "reported_at": "2026-12-14T09:44:16.676568"
     }
   }
 }
