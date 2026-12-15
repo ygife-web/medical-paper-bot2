@@ -1,41 +1,5 @@
 {
   "reported_pmids": {
-    "42270529": {
-      "title": "Perioperative discontinuation of SGLT2-inhibitors and cardiac complications after noncardiac surgery: secondary analysis of two prospective observational cohort studies.",
-      "reported_at": "2026-06-17T12:57:54.079790"
-    },
-    "42287860": {
-      "title": "Effect of midodrine on orthostatic intolerance after hip and knee arthroplasty: A randomized controlled trial (the MObILE study).",
-      "reported_at": "2026-06-17T12:57:54.079790"
-    },
-    "42294779": {
-      "title": "What a pain! The elusive management of an individual patient with SCN9A sodium channelopathy in the perioperative setting.",
-      "reported_at": "2026-06-17T12:57:54.079790"
-    },
-    "42274020": {
-      "title": "Disability after non-cardiac surgery - patient-centred outcomes and resource utilisation after non-cardiac surgery (PACORUS): a prospective multicentre cohort study.",
-      "reported_at": "2026-06-17T12:57:54.079790"
-    },
-    "42150044": {
-      "title": "Prehospital Resuscitation with Type O Whole Blood for Trauma and Hemorrhage.",
-      "reported_at": "2026-06-18T12:00:52.679475"
-    },
-    "42090639": {
-      "title": "Effect of Weight-based versus Absolute Norepinephrine Dosing on Mortality Risk in Obese Patients with Septic Shock: An Observational, Multicohort, Retrospective Study.",
-      "reported_at": "2026-06-18T12:00:52.679475"
-    },
-    "42301312": {
-      "title": "Current knowledge and challenges of sepsis-associated encephalopathy.",
-      "reported_at": "2026-06-18T12:00:52.679475"
-    },
-    "42285119": {
-      "title": "Postpartum haemorrhage: epidemiology, consequences, and missed opportunities.",
-      "reported_at": "2026-06-18T12:00:52.679475"
-    },
-    "42274006": {
-      "title": "Vasopressors or Fluids in Early Septic Shock.",
-      "reported_at": "2026-06-18T12:00:52.679475"
-    },
     "42259337": {
       "title": "Elecoglipron, an oral small molecule GLP-1 receptor agonist in adults with obesity or overweight (VISTA): a multicentre, phase 2, randomised, placebo-controlled clinical trial.",
       "reported_at": "2026-06-20T08:37:21.622583"
@@ -2175,6 +2139,18 @@
     "43159651": {
       "title": "Coronary-Artery Bypass Grafting.",
       "reported_at": "2026-12-14T09:44:16.676568"
+    },
+    "42670987": {
+      "title": "Timing of PCI in Patients Undergoing Transcatheter Aortic-Valve Implantation.",
+      "reported_at": "2026-12-15T15:50:23.478766"
+    },
+    "41672766": {
+      "title": "Updated 5-year outcomes of transcatheter versus surgical aortic valve replacement in patients with severe aortic stenosis at low- to intermediate-surgical risk: a systematic review.",
+      "reported_at": "2026-12-15T15:50:23.478766"
+    },
+    "43187242": {
+      "title": "Dynamic antithrombotic management in atrial fibrillation: balancing stroke, ischaemic and bleeding risk across different clinical scenarios.",
+      "reported_at": "2026-12-15T15:50:23.478766"
     }
   }
 }
