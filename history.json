@@ -1,29 +1,5 @@
 {
   "reported_pmids": {
-    "42259337": {
-      "title": "Elecoglipron, an oral small molecule GLP-1 receptor agonist in adults with obesity or overweight (VISTA): a multicentre, phase 2, randomised, placebo-controlled clinical trial.",
-      "reported_at": "2026-06-20T08:37:21.622583"
-    },
-    "42259343": {
-      "title": "Elecoglipron, an oral small molecule GLP-1 receptor agonist in adults with type 2 diabetes (SOLSTICE): a multicentre, phase 2b, randomised, placebo-controlled trial.",
-      "reported_at": "2026-06-20T08:37:21.622583"
-    },
-    "42305067": {
-      "title": "Reducing High-risk Meal Tray Delivery Errors in Inpatient Rehabilitation Through Wristband Scanning and Interdisciplinary Workflow Optimization.",
-      "reported_at": "2026-06-20T08:37:21.622583"
-    },
-    "41841706": {
-      "title": "Prehospital Whole Blood in Traumatic Hemorrhage - A Randomized Controlled Trial.",
-      "reported_at": "2026-06-20T08:37:21.622583"
-    },
-    "42217458": {
-      "title": "Tafasitamab plus lenalidomide and R-CHOP versus R-CHOP for first-line treatment of patients with high-risk diffuse large B-cell lymphoma (frontMIND): a global, phase 3, randomised, double-blind, placebo-controlled trial.",
-      "reported_at": "2026-06-20T08:37:21.622583"
-    },
-    "42309961": {
-      "title": "Culture, power and practice: Critical discourse analysis of workplace-based assessments in hierarchical postgraduate medical education.",
-      "reported_at": "2026-06-21T10:54:49.713957"
-    },
     "42309548": {
       "title": "Comparison of intrathecal morphine versus thoracic paravertebral block for video-assisted thoracoscopic surgery: a randomized non-inferiority trial.",
       "reported_at": "2026-06-22T16:16:09.065380"
@@ -2171,6 +2147,10 @@
     "43166842": {
       "title": "No reproducible age threshold for textbook outcomes after carotid endarterectomy vs. transcarotid artery revascularization.",
       "reported_at": "2026-12-17T01:57:25.171900"
+    },
+    "43205768": {
+      "title": "Is Left Atrial Appendage Occlusion as Effective in Stroke and Heart Failure Prevention as Cox Maze Procedure for Patients with Atrial Fibrillation?",
+      "reported_at": "2026-12-19T00:56:47.007765"
     }
   }
 }
