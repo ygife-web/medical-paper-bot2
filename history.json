@@ -1,37 +1,5 @@
 {
   "reported_pmids": {
-    "42309548": {
-      "title": "Comparison of intrathecal morphine versus thoracic paravertebral block for video-assisted thoracoscopic surgery: a randomized non-inferiority trial.",
-      "reported_at": "2026-06-22T16:16:09.065380"
-    },
-    "42294965": {
-      "title": "Determinants of Delayed Recovery of Consciousness After Analgosedation Discontinuation in the ICU: Insights From Patients With COVID-19 Hypoxemic Respiratory Failure.",
-      "reported_at": "2026-06-22T16:16:09.065380"
-    },
-    "42295435": {
-      "title": "Predictive value of ultrasound-measured tongue base thickness for upper airway obstruction during monitored anesthesia care: a single-center prospective observational study.",
-      "reported_at": "2026-06-22T16:16:09.065380"
-    },
-    "42329746": {
-      "title": "Enhanced recovery pathways for patients with chronic pain: beyond standard protocols - a narrative review.",
-      "reported_at": "2026-06-23T10:48:55.213525"
-    },
-    "42301200": {
-      "title": "Regional anaesthesia and analgesia in surgical patients with chronic preoperative pain: mechanisms, evidence, and clinical implications.",
-      "reported_at": "2026-06-23T10:48:55.213525"
-    },
-    "42317096": {
-      "title": "Wide-awake local anesthesia no tourniquet (WALANT) versus brachial plexus block for upper extremity surgery: a systematic review and meta-analysis.",
-      "reported_at": "2026-06-23T10:48:55.213525"
-    },
-    "42304663": {
-      "title": "The analgesic efficacy of intrathecal morphine compared to peripheral regional analgesia in total hip arthroplasty: A systematic review and meta-analysis.",
-      "reported_at": "2026-06-23T10:48:55.213525"
-    },
-    "42313662": {
-      "title": "Novel technologies and innovations in postoperative follow-up after regional anesthesia.",
-      "reported_at": "2026-06-23T10:48:55.213525"
-    },
     "41911318": {
       "title": "Intraoperative Hemodynamic Management during Liver Transplantation and Postoperative Morbidity: A Multicenter Cohort Study.",
       "reported_at": "2026-06-24T10:28:53.167010"
@@ -2151,6 +2119,26 @@
     "43205768": {
       "title": "Is Left Atrial Appendage Occlusion as Effective in Stroke and Heart Failure Prevention as Cox Maze Procedure for Patients with Atrial Fibrillation?",
       "reported_at": "2026-12-19T00:56:47.007765"
+    },
+    "43194690": {
+      "title": "Contemporary Outcomes and Management of ST-Segment Elevation Myocardial Infarction in Patients With Prior Coronary Artery Bypass Grafting.",
+      "reported_at": "2026-12-21T00:49:23.002525"
+    },
+    "43205693": {
+      "title": "Prophylactic Left Atrial Appendage Occlusion & Thromboembolic Events: A Society of Thoracic Surgeons Adult Cardiac Surgery Database Analysis.",
+      "reported_at": "2026-12-21T00:49:23.002525"
+    },
+    "41592807": {
+      "title": "Computed tomography coronary angiography to facilitate clinical decision-making and selective invasive angiography in patients with prior bypass grafting presenting with acute coronary syndromes.",
+      "reported_at": "2026-12-21T00:49:23.002525"
+    },
+    "43196446": {
+      "title": "When Surgery is Not an Option: Hybrid Drug-Eluting Stent and Drug-Coated Balloon Revascularization in Complex Multivessel Coronary Disease.",
+      "reported_at": "2026-12-21T00:49:23.002525"
+    },
+    "43211869": {
+      "title": "Short- and Intermediate-Term Outcomes for Multi-Valve Cardiac Surgery.",
+      "reported_at": "2026-12-21T00:49:23.002525"
     }
   }
 }
