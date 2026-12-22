@@ -1,9 +1,5 @@
 {
   "reported_pmids": {
-    "41911318": {
-      "title": "Intraoperative Hemodynamic Management during Liver Transplantation and Postoperative Morbidity: A Multicenter Cohort Study.",
-      "reported_at": "2026-06-24T10:28:53.167010"
-    },
     "42315625": {
       "title": "How to optimize brain perfusion and prevent cerebral complications during extracorporeal life support.",
       "reported_at": "2026-06-25T10:00:32.644001"
@@ -2139,6 +2135,26 @@
     "43211869": {
       "title": "Short- and Intermediate-Term Outcomes for Multi-Valve Cardiac Surgery.",
       "reported_at": "2026-12-21T00:49:23.002525"
+    },
+    "43218755": {
+      "title": "Non-Linear Impact of Oversizing in Transcatheter Aortic Valve Implantation With Self-Expanding Valves on Paravalvular Leakage.",
+      "reported_at": "2026-12-22T02:56:21.999856"
+    },
+    "43210982": {
+      "title": "Risk of Renal Failure After Cardiac Computed Angiography for TAVR in a Contemporary Cohort.",
+      "reported_at": "2026-12-22T02:56:21.999856"
+    },
+    "43211916": {
+      "title": "Sex differences in outcomes after PCI versus medical therapy in TAVI patients with coronary artery disease: A prespecified secondary analysis of the NOTION-3 randomized trial.",
+      "reported_at": "2026-12-22T02:56:21.999856"
+    },
+    "43211868": {
+      "title": "Contemporary Trends in Utilization and Outcomes of Aortic Annular Enlargement During Aortic Valve Replacement.",
+      "reported_at": "2026-12-22T02:56:21.999856"
+    },
+    "43218807": {
+      "title": "What Are the Clinical Outcomes, Incidence of Conversion to General Anaesthesia, and Reasons for Conversion Among Patients Undergoing Nurse-Led Sedation and Analgesia for Transcatheter Aortic Valve Implantation: A Systematic Review.",
+      "reported_at": "2026-12-22T02:56:21.999856"
     }
   }
 }
