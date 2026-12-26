@@ -1,17 +1,5 @@
 {
   "reported_pmids": {
-    "42350172": {
-      "title": "Eye-tracking technology applied to regional anaesthesia task performance, safety and skill acquisition: a scoping review.",
-      "reported_at": "2026-06-28T08:36:04.517433"
-    },
-    "42324172": {
-      "title": "With great power comes great responsibility: How narrow conceptions of validity in high-stakes testing undermine competence.",
-      "reported_at": "2026-06-28T08:36:04.517433"
-    },
-    "42228455": {
-      "title": "Crisis resource management in nonoperating room anesthesia.",
-      "reported_at": "2026-06-28T08:36:04.517433"
-    },
     "42362357": {
       "title": "New persistent opioid use following surgery among opioid-naïve patients in the USA: a systematic review and meta-analysis of observational studies.",
       "reported_at": "2026-06-29T13:18:53.395803"
@@ -2143,6 +2131,10 @@
     "43064528": {
       "title": "Longest atrial fibrillation episode and clinical outcomes in implantable cardioverter-defibrillator recipients.",
       "reported_at": "2026-12-25T01:57:34.939879"
+    },
+    "43240857": {
+      "title": "Hospital-Level Resources Addressing Social Determinants of Health Are Associated with Reduced Mortality After Congenital Heart Surgery.",
+      "reported_at": "2026-12-26T01:53:32.391329"
     }
   }
 }
